@@ -16,9 +16,7 @@ namespace _2026_1AI_1_MINAR_KUBASCIK_PROJECT1
     /// </summary>
     public partial class MainWindow : Window
     {
-        /// <summary>
-        /// //
-        /// </summary>
+       
         public MainWindow()
         {
             InitializeComponent();
