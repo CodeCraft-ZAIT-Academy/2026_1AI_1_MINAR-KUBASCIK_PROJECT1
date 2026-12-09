@@ -9,6 +9,7 @@
     <Grid>
         <Button Content="Button" HorizontalAlignment="Left" Margin="331,199,0,0" VerticalAlignment="Top"/>
         <Button Content="Button" HorizontalAlignment="Left" Height="78" Margin="143,101,0,0" VerticalAlignment="Top" Width="127"/>
+        <Button Content="Button" HorizontalAlignment="Left" Margin="537,101,0,0" VerticalAlignment="Top" Height="290" Width="132"/>
 
     </Grid>
 </Window>
